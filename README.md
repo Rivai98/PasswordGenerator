@@ -1,5 +1,5 @@
 # Password Generator
-
+![password generator](https://github.com/user-attachments/assets/e5492ccf-e50d-4ccf-bdef-8fcc4d8fb2d5)
 A simple, fast password generator web application that creates secure random passwords with customizable options.
 
 ## Features
@@ -38,4 +38,5 @@ Passwords are generated from:
 - `index.html` - Main HTML template
 - `index.js` - JavaScript logic for password generation
 - `style.css` - Styling and layout
+
 
