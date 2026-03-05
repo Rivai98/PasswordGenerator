@@ -11,20 +11,48 @@ let pass2El = document.getElementById("pass2");
 let btn =document.getElementById("btn")
 let copyText1 = document.getElementById("copyText1")
 let copyText2 = document.getElementById("copyText2")
+let numbersInput = document.getElementById("numbers")
+let symbolsInput = document.getElementById("symbols")
+let charcterslength = characters.length
+
+
+
+
 btn.addEventListener("click", function (){
     pass1El.textContent= ""
     pass2El.textContent =""
     
-    for(let i= 0 ;i <passwordLength; i++ ){
-        let randomNumber1 = Math.floor(Math.random() * characters.length)
-        let randomNumber2 = Math.floor(Math.random() * characters.length)
-
-        pass1El.textContent += characters[ randomNumber1]; 
-        pass2El.textContent += characters[randomNumber2];
-
+    for(let i = 0; i < passwordLength; i++) {
+        // Generate password 1
+        let char1 = getValidCharacter();
+        pass1El.textContent += char1;
+        
+        // Generate password 2
+        let char2 = getValidCharacter();
+        pass2El.textContent += char2;
     }
+})
 
-}) 
+function getValidCharacter() {
+    let char;
+    do {
+        let randomNumber = Math.floor(Math.random() * characters.length);
+        char = characters[randomNumber];
+    } while (!isCharacterValid(char));
+    return char;
+}
+
+function isCharacterValid(char) {
+    // Filter out numbers if unchecked
+    if (!numbersInput.checked && /[0-9]/.test(char)) {
+        return false;
+    }
+    // Filter out symbols if unchecked
+    if (!symbolsInput.checked && /[~`!@#$%^&*()_\-+={}\[\]|:;<>,.?\/]/.test(char)) {
+        return false;
+    }
+    return true;
+} 
 
 
 
