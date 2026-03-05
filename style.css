@@ -1,0 +1,64 @@
+body{
+    margin: 0; 
+    text-align: center;
+    background-color:#1C1C1C;
+}
+#main{
+    width: 550px;
+    height: 550px;
+    background-color: #1F2937; 
+    margin: 50px auto;
+    padding:115px 52px ;
+    text-align: start;
+    border-radius: 6px;
+  
+}
+
+h1{
+    color: #FFFFFF; 
+    text-align: start;
+    font-family: "Karla",sans-serif;
+    font-style: normal ;
+    font-weight: bold;
+    font-size: 40px;
+
+}
+span{
+    color:#10B981; 
+}
+
+p{
+    color:#D5D4D8; 
+    font-family: "Inter",sans-serif;
+}
+button{
+    margin:51px 0 ; 
+    background-color: #10B981;
+    border:none; 
+    color:white;    
+    padding: 9px 15px; 
+    border-radius: 6px;
+}
+
+hr{
+   
+    border: 1px solid #2F3E53; 
+}
+
+
+#password-container{
+    display: flex;
+    margin: 35px 0;
+}
+.pass{
+    background-color: #273549;
+    width: 211px ;
+   height: 20px;
+    margin:0  auto;
+    border-radius: 6px;
+    color: #55F991; 
+    padding:10px 15px 10px 15px;
+    text-align: center;
+
+
+}
